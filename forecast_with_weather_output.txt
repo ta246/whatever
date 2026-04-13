@@ -1,0 +1,280 @@
+=== Starting electricity_forecast_with_weather.m ===
+Reading file as text: data_2025_jan.xlsx
+Header: Date,Load,Price
+Successfully loaded data file: data_2025_jan.xlsx
+Number of rows: 29
+Number of columns: 3
+Column names: Date, Load, Price
+First 5 rows:
+    2025-01-02    1050    52
+    2025-01-03    980    49
+    2025-01-04    1100    55
+    2025-01-05    1150    58
+    2025-01-06    1020    51
+
+Successfully loaded weather data file: shijiyunyundata.xlsx.xlsx
+Number of weather data rows: 17568
+Weather data columns: Date, time, x____, x_____1, x_____, x______1, x_____2, x_____3, x______, x_______, x_____4, x_____5, x______2, x______3, x_____6, x_____7, x_____8, price, x_____9, x_____10
+First 5 weather data rows:
+Error loading weather data: 无法从 table 转换为 文本。
+Using simulated weather data instead
+Data loaded successfully
+Checking column availability:
+Available columns: Date, Load, Price
+Date column type: datetime
+Price column type: double
+Load column type: double
+Price shape: 29   1
+First 5 prices:
+    52
+    49
+    55
+    58
+    51
+
+Successfully extracted time series data
+Number of data points: 29
+Date range: 02-Jan-2025 to 30-Jan-2025
+Price range: 48 to 61
+ADF test result: h = 0, p-value = 0.63359
+Data is non-stationary, performing differencing
+=== Model Optimization ===
+ARIMA(1,1,1) - MSE: 15.0135
+ARIMA(1,1,2) - MSE: 10.7777
+Error fitting ARIMA(1,1,3): Estimated variance model is invalid.
+ARIMA(1,1,4) - MSE: 6.8548
+ARIMA(1,1,5) - MSE: 6.4732
+Error fitting ARIMA(1,1,6): Estimated variance model is invalid.
+ARIMA(1,1,7) - MSE: 4.9831
+ARIMA(1,1,8) - MSE: 3.9542
+Error fitting ARIMA(1,1,9): Estimated variance model is invalid.
+Error fitting ARIMA(1,1,10): Estimated variance model is invalid.
+Error fitting ARIMA(1,1,11): Estimated variance model is invalid.
+Error fitting ARIMA(1,1,12): Estimated variance model is invalid.
+Error fitting ARIMA(1,1,13): Estimated variance model is invalid.
+Error fitting ARIMA(1,1,14): Estimated variance model is invalid.
+Error fitting ARIMA(1,1,15): Estimated variance model is invalid.
+ARIMA(2,1,1) - MSE: 11.9925
+ARIMA(2,1,2) - MSE: 10.7479
+Error fitting ARIMA(2,1,3): Estimated variance model is invalid.
+ARIMA(2,1,4) - MSE: 6.4975
+Error fitting ARIMA(2,1,5): Estimated variance model is invalid.
+Error fitting ARIMA(2,1,6): Estimated variance model is invalid.
+Error fitting ARIMA(2,1,7): Estimated variance model is invalid.
+Error fitting ARIMA(2,1,8): Estimated variance model is invalid.
+Error fitting ARIMA(2,1,9): Estimated variance model is invalid.
+Error fitting ARIMA(2,1,10): Estimated variance model is invalid.
+Error fitting ARIMA(2,1,11): Estimated variance model is invalid.
+Error fitting ARIMA(2,1,12): Estimated variance model is invalid.
+Error fitting ARIMA(2,1,13): Estimated variance model is invalid.
+Error fitting ARIMA(2,1,14): Estimated variance model is invalid.
+Error fitting ARIMA(2,1,15): Estimated variance model is invalid.
+ARIMA(3,1,1) - MSE: 11.9492
+ARIMA(3,1,2) - MSE: 9.4785
+ARIMA(3,1,3) - MSE: 7.2091
+Error fitting ARIMA(3,1,4): Estimated variance model is invalid.
+Error fitting ARIMA(3,1,5): Estimated variance model is invalid.
+ARIMA(3,1,6) - MSE: 4.7471
+ARIMA(3,1,7) - MSE: 3.6981
+Error fitting ARIMA(3,1,8): Estimated variance model is invalid.
+Error fitting ARIMA(3,1,9): Estimated variance model is invalid.
+ARIMA(3,1,10) - MSE: 1.8838
+Error fitting ARIMA(3,1,11): Estimated variance model is invalid.
+ARIMA(3,1,12) - MSE: 1.5292
+Error fitting ARIMA(3,1,13): Estimated variance model is invalid.
+Error fitting ARIMA(3,1,14): Estimated variance model is invalid.
+Error fitting ARIMA(3,1,15): Estimated variance model is invalid.
+ARIMA(4,1,1) - MSE: 8.8512
+ARIMA(4,1,2) - MSE: 8.7152
+ARIMA(4,1,3) - MSE: 6.6578
+Error fitting ARIMA(4,1,4): Estimated variance model is invalid.
+Error fitting ARIMA(4,1,5): Estimated variance model is invalid.
+ARIMA(4,1,6) - MSE: 4.1371
+Error fitting ARIMA(4,1,7): Estimated variance model is invalid.
+Error fitting ARIMA(4,1,8): Estimated variance model is invalid.
+Error fitting ARIMA(4,1,9): Estimated variance model is invalid.
+ARIMA(4,1,10) - MSE: 2.4806
+Error fitting ARIMA(4,1,11): Estimated variance model is invalid.
+Error fitting ARIMA(4,1,12): Estimated variance model is invalid.
+Error fitting ARIMA(4,1,13): Estimated variance model is invalid.
+Error fitting ARIMA(4,1,14): Estimated variance model is invalid.
+Error fitting ARIMA(4,1,15): Estimated variance model is invalid.
+ARIMA(5,1,1) - MSE: 4.5468
+ARIMA(5,1,2) - MSE: 3.9682
+ARIMA(5,1,3) - MSE: 3.1039
+ARIMA(5,1,4) - MSE: 3.2336
+ARIMA(5,1,5) - MSE: 3.2404
+ARIMA(5,1,6) - MSE: 2.7024
+ARIMA(5,1,7) - MSE: 2.3031
+Error fitting ARIMA(5,1,8): Estimated variance model is invalid.
+ARIMA(5,1,9) - MSE: 1.9436
+Error fitting ARIMA(5,1,10): Estimated variance model is invalid.
+Error fitting ARIMA(5,1,11): Estimated variance model is invalid.
+Error fitting ARIMA(5,1,12): Estimated variance model is invalid.
+Error fitting ARIMA(5,1,13): Estimated variance model is invalid.
+Error fitting ARIMA(5,1,14): Estimated variance model is invalid.
+Error fitting ARIMA(5,1,15): Estimated variance model is invalid.
+ARIMA(6,1,1) - MSE: 0.7797
+ARIMA(6,1,2) - MSE: 0.7495
+ARIMA(6,1,3) - MSE: 0.7385
+ARIMA(6,1,4) - MSE: 0.7378
+ARIMA(6,1,5) - MSE: 0.6568
+ARIMA(6,1,6) - MSE: 0.6568
+ARIMA(6,1,7) - MSE: 0.5430
+ARIMA(6,1,8) - MSE: 0.5290
+ARIMA(6,1,9) - MSE: 0.4837
+Error fitting ARIMA(6,1,10): Estimated variance model is invalid.
+ARIMA(6,1,11) - MSE: 0.3891
+Error fitting ARIMA(6,1,12): Estimated variance model is invalid.
+Error fitting ARIMA(6,1,13): Estimated variance model is invalid.
+Error fitting ARIMA(6,1,14): Estimated variance model is invalid.
+Error fitting ARIMA(6,1,15): Estimated variance model is invalid.
+ARIMA(7,1,1) - MSE: 0.6672
+ARIMA(7,1,2) - MSE: 0.6264
+ARIMA(7,1,3) - MSE: 0.7295
+ARIMA(7,1,4) - MSE: 0.7255
+ARIMA(7,1,5) - MSE: 0.6564
+Error fitting ARIMA(7,1,6): Estimated variance model is invalid.
+Error fitting ARIMA(7,1,7): Estimated variance model is invalid.
+ARIMA(7,1,8) - MSE: 0.4399
+Error fitting ARIMA(7,1,9): Estimated variance model is invalid.
+Error fitting ARIMA(7,1,10): Estimated variance model is invalid.
+Error fitting ARIMA(7,1,11): Estimated variance model is invalid.
+Error fitting ARIMA(7,1,12): Estimated variance model is invalid.
+Error fitting ARIMA(7,1,13): Estimated variance model is invalid.
+Error fitting ARIMA(7,1,14): Estimated variance model is invalid.
+Error fitting ARIMA(7,1,15): Estimated variance model is invalid.
+ARIMA(8,1,1) - MSE: 0.4047
+ARIMA(8,1,2) - MSE: 0.3855
+Error fitting ARIMA(8,1,3): Estimated variance model is invalid.
+ARIMA(8,1,4) - MSE: 0.2679
+Error fitting ARIMA(8,1,5): Estimated variance model is invalid.
+ARIMA(8,1,6) - MSE: 0.3029
+Error fitting ARIMA(8,1,7): Estimated variance model is invalid.
+Error fitting ARIMA(8,1,8): Estimated variance model is invalid.
+Error fitting ARIMA(8,1,9): Estimated variance model is invalid.
+Error fitting ARIMA(8,1,10): Estimated variance model is invalid.
+Error fitting ARIMA(8,1,11): Estimated variance model is invalid.
+Error fitting ARIMA(8,1,12): Estimated variance model is invalid.
+Error fitting ARIMA(8,1,13): Estimated variance model is invalid.
+Error fitting ARIMA(8,1,14): Estimated variance model is invalid.
+Error fitting ARIMA(8,1,15): Estimated variance model is invalid.
+ARIMA(9,1,1) - MSE: 0.2932
+ARIMA(9,1,2) - MSE: 0.1969
+ARIMA(9,1,3) - MSE: 0.1121
+Error fitting ARIMA(9,1,4): Estimated variance model is invalid.
+ARIMA(9,1,5) - MSE: 0.0928
+Error fitting ARIMA(9,1,6): Estimated variance model is invalid.
+Error fitting ARIMA(9,1,7): Estimated variance model is invalid.
+Error fitting ARIMA(9,1,8): Estimated variance model is invalid.
+Error fitting ARIMA(9,1,9): Estimated variance model is invalid.
+Error fitting ARIMA(9,1,10): Estimated variance model is invalid.
+Error fitting ARIMA(9,1,11): Estimated variance model is invalid.
+Error fitting ARIMA(9,1,12): Estimated variance model is invalid.
+Error fitting ARIMA(9,1,13): Estimated variance model is invalid.
+Error fitting ARIMA(9,1,14): Estimated variance model is invalid.
+Error fitting ARIMA(9,1,15): Estimated variance model is invalid.
+ARIMA(10,1,1) - MSE: 0.2852
+ARIMA(10,1,2) - MSE: 0.1916
+Error fitting ARIMA(10,1,3): Estimated variance model is invalid.
+Error fitting ARIMA(10,1,4): Estimated variance model is invalid.
+Error fitting ARIMA(10,1,5): Estimated variance model is invalid.
+Error fitting ARIMA(10,1,6): Estimated variance model is invalid.
+Error fitting ARIMA(10,1,7): Estimated variance model is invalid.
+Error fitting ARIMA(10,1,8): Estimated variance model is invalid.
+Error fitting ARIMA(10,1,9): Estimated variance model is invalid.
+Error fitting ARIMA(10,1,10): Estimated variance model is invalid.
+Error fitting ARIMA(10,1,11): Estimated variance model is invalid.
+Error fitting ARIMA(10,1,12): Estimated variance model is invalid.
+Error fitting ARIMA(10,1,13): Estimated variance model is invalid.
+Error fitting ARIMA(10,1,14): Estimated variance model is invalid.
+Error fitting ARIMA(10,1,15): Estimated variance model is invalid.
+ARIMA(11,1,1) - MSE: 0.2832
+ARIMA(11,1,2) - MSE: 0.2332
+ARIMA(11,1,3) - MSE: 0.1119
+Error fitting ARIMA(11,1,4): Estimated variance model is invalid.
+Error fitting ARIMA(11,1,5): Estimated variance model is invalid.
+Error fitting ARIMA(11,1,6): Estimated variance model is invalid.
+Error fitting ARIMA(11,1,7): Estimated variance model is invalid.
+Error fitting ARIMA(11,1,8): Estimated variance model is invalid.
+Error fitting ARIMA(11,1,9): Estimated variance model is invalid.
+Error fitting ARIMA(11,1,10): Estimated variance model is invalid.
+Error fitting ARIMA(11,1,11): Estimated variance model is invalid.
+Error fitting ARIMA(11,1,12): Estimated variance model is invalid.
+Error fitting ARIMA(11,1,13): Estimated variance model is invalid.
+Error fitting ARIMA(11,1,14): Estimated variance model is invalid.
+Error fitting ARIMA(11,1,15): Estimated variance model is invalid.
+ARIMA(12,1,1) - MSE: 0.1963
+ARIMA(12,1,2) - MSE: 2.1076
+Error fitting ARIMA(12,1,3): Estimated variance model is invalid.
+Error fitting ARIMA(12,1,4): Estimated variance model is invalid.
+Error fitting ARIMA(12,1,5): Estimated variance model is invalid.
+Error fitting ARIMA(12,1,6): Estimated variance model is invalid.
+Error fitting ARIMA(12,1,7): Estimated variance model is invalid.
+Error fitting ARIMA(12,1,8): Estimated variance model is invalid.
+Error fitting ARIMA(12,1,9): Estimated variance model is invalid.
+Error fitting ARIMA(12,1,10): Estimated variance model is invalid.
+Error fitting ARIMA(12,1,11): Estimated variance model is invalid.
+Error fitting ARIMA(12,1,12): Estimated variance model is invalid.
+Error fitting ARIMA(12,1,13): Estimated variance model is invalid.
+Error fitting ARIMA(12,1,14): Estimated variance model is invalid.
+Error fitting ARIMA(12,1,15): Input response series has an insufficient number of observations.
+ARIMA(13,1,1) - MSE: 0.2029
+Error fitting ARIMA(13,1,2): Estimated variance model is invalid.
+ARIMA(13,1,3) - MSE: 0.1571
+Error fitting ARIMA(13,1,4): Estimated variance model is invalid.
+Error fitting ARIMA(13,1,5): Estimated variance model is invalid.
+Error fitting ARIMA(13,1,6): Estimated variance model is invalid.
+ARIMA(13,1,7) - MSE: 0.0748
+Error fitting ARIMA(13,1,8): Estimated variance model is invalid.
+Error fitting ARIMA(13,1,9): Estimated variance model is invalid.
+Error fitting ARIMA(13,1,10): Estimated variance model is invalid.
+Error fitting ARIMA(13,1,11): Estimated variance model is invalid.
+Error fitting ARIMA(13,1,12): Estimated variance model is invalid.
+Error fitting ARIMA(13,1,13): Estimated variance model is invalid.
+Error fitting ARIMA(13,1,14): Input response series has an insufficient number of observations.
+Error fitting ARIMA(13,1,15): Input response series has an insufficient number of observations.
+ARIMA(14,1,1) - MSE: 0.1026
+Error fitting ARIMA(14,1,2): Estimated variance model is invalid.
+ARIMA(14,1,3) - MSE: 0.0702
+ARIMA(14,1,4) - MSE: 0.0767
+Error fitting ARIMA(14,1,5): Estimated variance model is invalid.
+Error fitting ARIMA(14,1,6): Estimated variance model is invalid.
+Error fitting ARIMA(14,1,7): Estimated variance model is invalid.
+Error fitting ARIMA(14,1,8): Estimated variance model is invalid.
+Error fitting ARIMA(14,1,9): Estimated variance model is invalid.
+Error fitting ARIMA(14,1,10): Estimated variance model is invalid.
+Error fitting ARIMA(14,1,11): Estimated variance model is invalid.
+Error fitting ARIMA(14,1,12): Estimated variance model is invalid.
+Error fitting ARIMA(14,1,13): Input response series has an insufficient number of observations.
+Error fitting ARIMA(14,1,14): Input response series has an insufficient number of observations.
+Error fitting ARIMA(14,1,15): Input response series has an insufficient number of observations.
+ARIMA(15,1,1) - MSE: 0.0839
+Error fitting ARIMA(15,1,2): Estimated variance model is invalid.
+Error fitting ARIMA(15,1,3): Estimated variance model is invalid.
+ARIMA(15,1,4) - MSE: 0.0653
+Error fitting ARIMA(15,1,5): Estimated variance model is invalid.
+Error fitting ARIMA(15,1,6): Estimated variance model is invalid.
+Error fitting ARIMA(15,1,7): Estimated variance model is invalid.
+Error fitting ARIMA(15,1,8): Estimated variance model is invalid.
+Error fitting ARIMA(15,1,9): Estimated variance model is invalid.
+Error fitting ARIMA(15,1,10): Estimated variance model is invalid.
+Error fitting ARIMA(15,1,11): Estimated variance model is invalid.
+Error fitting ARIMA(15,1,12): Input response series has an insufficient number of observations.
+Error fitting ARIMA(15,1,13): Input response series has an insufficient number of observations.
+Error fitting ARIMA(15,1,14): Input response series has an insufficient number of observations.
+Error fitting ARIMA(15,1,15): Input response series has an insufficient number of observations.
+
+Optimal model based on MSE: ARIMA(15,1,4)
+Minimum MSE: 0.0653
+Successfully fitted optimal ARIMA model
+Optimal model: ARIMA(15,1,4)
+Minimum MSE: 0.0653
+Last original price: 55
+forecast_diff shape: 96   1
+forecast_ci shape: 96   1
+prices shape: 29   1
+Undifferencing the forecast values
+Trend: 0.107143
+Error in forecasting:
+要串联的数组的维度不一致。

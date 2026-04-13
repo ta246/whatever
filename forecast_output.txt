@@ -1,0 +1,380 @@
+=== Starting electricity_forecast.m ===
+Reading file as CSV: data.xlsx
+Error loading data:
+FileType 'spreadsheet' 的参数 'Delimiter' 不受支持。
+=== Starting electricity_forecast.m ===
+Reading file as text: data.xlsx
+Header: Date,Load,Price
+Successfully loaded data file: data.xlsx
+Number of rows: 7
+Number of columns: 3
+Column names: Date, Load, Price
+First 5 rows:
+       Date       Load    Price
+    __________    ____    _____
+
+    2024-12-25    1000     50  
+    2024-12-26    1050     52  
+    2024-12-27     980     49  
+    2024-12-28    1100     55  
+    2024-12-29    1150     58  
+
+Data loaded successfully
+Error: Date column not found
+Available columns:
+    {'Date'}    {'Load'}    {'Price'}
+
+=== Starting electricity_forecast.m ===
+Reading file as text: data.xlsx
+Header: Date,Load,Price
+Successfully loaded data file: data.xlsx
+Number of rows: 7
+Number of columns: 3
+Column names: Date, Load, Price
+First 5 rows:
+       Date       Load    Price
+    __________    ____    _____
+
+    2024-12-25    1000     50  
+    2024-12-26    1050     52  
+    2024-12-27     980     49  
+    2024-12-28    1100     55  
+    2024-12-29    1150     58  
+
+Data loaded successfully
+Checking column availability:
+Available columns: Date, Load, Price
+Date column type: datetime
+Price column type: double
+Load column type: double
+Successfully extracted time series data
+Number of data points: 7
+Date range: 25-Dec-2024 to 31-Dec-2024
+Price range: 48 to 58
+Error in stationarity test:
+Effective sample size of the data less than the minimum 10 in the table of critical values.
+[警告: Lower bound constraints are active; standard errors may be inaccurate.] 
+[> 位置：arima/estimate (第 1242 行)
+位置: electricity_forecast (第 140 行)] 
+ 
+    ARIMA(1,1,1) Model (Gaussian Distribution):
+ 
+                 Value      StandardError    TStatistic    PValue 
+                ________    _____________    __________    _______
+
+    Constant     0.32164        0.4981         0.64574     0.51845
+    AR{1}       0.055393       0.89546        0.061859     0.95067
+    MA{1}             -1       0.74194         -1.3478     0.17771
+    Variance      11.054        15.905         0.69503     0.48703
+
+Successfully fitted ARIMA model
+  arima - 属性:
+
+     Description: "ARIMA(1,1,1) Model (Gaussian Distribution)"
+      SeriesName: "Y"
+    Distribution: Name = "Gaussian"
+               P: 2
+               D: 1
+               Q: 1
+        Constant: 0.321639
+              AR: {0.0553927} at lag [1]
+             SAR: {}
+              MA: {-1} at lag [1]
+             SMA: {}
+     Seasonality: 0
+            Beta: [1×0]
+        Variance: 11.0542
+Forecast completed successfully
+{位置 2 处的索引超出数组边界。索引不能超过 1。
+
+出错 electricity_forecast (第 177 行)
+      [forecast_ci(:,1); flipud(forecast_ci(:,2))], ...
+} 
+=== Starting electricity_forecast.m ===
+Reading file as text: data.xlsx
+Header: Date,Load,Price
+Successfully loaded data file: data.xlsx
+Number of rows: 7
+Number of columns: 3
+Column names: Date, Load, Price
+First 5 rows:
+       Date       Load    Price
+    __________    ____    _____
+
+    2024-12-25    1000     50  
+    2024-12-26    1050     52  
+    2024-12-27     980     49  
+    2024-12-28    1100     55  
+    2024-12-29    1150     58  
+
+Data loaded successfully
+Checking column availability:
+Available columns: Date, Load, Price
+Date column type: datetime
+Price column type: double
+Load column type: double
+Successfully extracted time series data
+Number of data points: 7
+Date range: 25-Dec-2024 to 31-Dec-2024
+Price range: 48 to 58
+Error in stationarity test:
+Effective sample size of the data less than the minimum 10 in the table of critical values.
+[警告: Lower bound constraints are active; standard errors may be inaccurate.] 
+[> 位置：arima/estimate (第 1242 行)
+位置: electricity_forecast (第 140 行)] 
+ 
+    ARIMA(1,1,1) Model (Gaussian Distribution):
+ 
+                 Value      StandardError    TStatistic    PValue 
+                ________    _____________    __________    _______
+
+    Constant     0.32164        0.4981         0.64574     0.51845
+    AR{1}       0.055393       0.89546        0.061859     0.95067
+    MA{1}             -1       0.74194         -1.3478     0.17771
+    Variance      11.054        15.905         0.69503     0.48703
+
+Successfully fitted ARIMA model
+  arima - 属性:
+
+     Description: "ARIMA(1,1,1) Model (Gaussian Distribution)"
+      SeriesName: "Y"
+    Distribution: Name = "Gaussian"
+               P: 2
+               D: 1
+               Q: 1
+        Constant: 0.321639
+              AR: {0.0553927} at lag [1]
+             SAR: {}
+              MA: {-1} at lag [1]
+             SMA: {}
+     Seasonality: 0
+            Beta: [1×0]
+        Variance: 11.0542
+forecast_values shape: 24   1
+forecast_ci shape: 24   1
+Forecast completed successfully
+Plot 1 completed
+Plot 2 completed
+Forecast results saved to forecast_results.xlsx
+\nForecast results:
+           Time            ForecastedPrice
+    ___________________    _______________
+
+    2025-01-01 00:00:00        0.32164    
+    2025-01-01 01:00:00         0.6611    
+    2025-01-01 02:00:00         1.0015    
+    2025-01-01 03:00:00          1.342    
+    2025-01-01 04:00:00         1.6825    
+    2025-01-01 05:00:00          2.023    
+    2025-01-01 06:00:00         2.3635    
+    2025-01-01 07:00:00          2.704    
+    2025-01-01 08:00:00         3.0445    
+    2025-01-01 09:00:00          3.385    
+    2025-01-01 10:00:00         3.7255    
+    2025-01-01 11:00:00          4.066    
+    2025-01-01 12:00:00         4.4065    
+    2025-01-01 13:00:00          4.747    
+    2025-01-01 14:00:00         5.0875    
+    2025-01-01 15:00:00          5.428    
+    2025-01-01 16:00:00         5.7685    
+    2025-01-01 17:00:00          6.109    
+    2025-01-01 18:00:00         6.4495    
+    2025-01-01 19:00:00           6.79    
+    2025-01-01 20:00:00         7.1305    
+    2025-01-01 21:00:00          7.471    
+    2025-01-01 22:00:00         7.8115    
+    2025-01-01 23:00:00          8.152    
+
+\nForecast completed successfully!
+=== Starting electricity_forecast.m ===
+Reading file as text: data.xlsx
+Header: Date,Load,Price
+Successfully loaded data file: data.xlsx
+Number of rows: 7
+Number of columns: 3
+Column names: Date, Load, Price
+First 5 rows:
+       Date       Load    Price
+    __________    ____    _____
+
+    2024-12-25    1000     50  
+    2024-12-26    1050     52  
+    2024-12-27     980     49  
+    2024-12-28    1100     55  
+    2024-12-29    1150     58  
+
+Data loaded successfully
+Checking column availability:
+Available columns: Date, Load, Price
+Date column type: datetime
+Price column type: double
+Load column type: double
+Successfully extracted time series data
+Number of data points: 7
+Date range: 25-Dec-2024 to 31-Dec-2024
+Price range: 48 to 58
+Error in stationarity test:
+Effective sample size of the data less than the minimum 10 in the table of critical values.
+[警告: Lower bound constraints are active; standard errors may be inaccurate.] 
+[> 位置：<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('arima/estimate', 'E:\123pan\toolbox\econ\econ\@arima\estimate.m', 1242)" style="font-weight:bold">arima/estimate</a> (<a href="matlab: opentoline('E:\123pan\toolbox\econ\econ\@arima\estimate.m',1242,0)">第 1242 行</a>)
+位置: <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('electricity_forecast', 'C:\Users\Administrator\Desktop\bishe\electricity_forecast.m', 140)" style="font-weight:bold">electricity_forecast</a> (<a href="matlab: opentoline('C:\Users\Administrator\Desktop\bishe\electricity_forecast.m',140,0)">第 140 行</a>)] 
+ 
+    ARIMA(1,1,1) Model (Gaussian Distribution):
+ 
+                 Value      StandardError    TStatistic    PValue 
+                ________    _____________    __________    _______
+
+    Constant     0.32164        0.4981         0.64574     0.51845
+    AR{1}       0.055393       0.89546        0.061859     0.95067
+    MA{1}             -1       0.74194         -1.3478     0.17771
+    Variance      11.054        15.905         0.69503     0.48703
+
+Successfully fitted ARIMA model
+  <a href="matlab:helpPopup('arima')" style="font-weight:bold">arima</a> - 属性:
+
+     Description: "ARIMA(1,1,1) Model (Gaussian Distribution)"
+      SeriesName: "Y"
+    Distribution: Name = "Gaussian"
+               P: 2
+               D: 1
+               Q: 1
+        Constant: 0.321639
+              AR: {0.0553927} at lag [1]
+             SAR: {}
+              MA: {-1} at lag [1]
+             SMA: {}
+     Seasonality: 0
+            Beta: [1×0]
+        Variance: 11.0542
+forecast_values shape: 24   1
+forecast_ci shape: 24   1
+Forecast completed successfully
+Plot 1 completed
+Plot 2 completed
+Forecast results saved to forecast_results.xlsx
+\nForecast results:
+           Time            ForecastedPrice
+    ___________________    _______________
+
+    2025-01-01 00:00:00        0.32164    
+    2025-01-01 01:00:00         0.6611    
+    2025-01-01 02:00:00         1.0015    
+    2025-01-01 03:00:00          1.342    
+    2025-01-01 04:00:00         1.6825    
+    2025-01-01 05:00:00          2.023    
+    2025-01-01 06:00:00         2.3635    
+    2025-01-01 07:00:00          2.704    
+    2025-01-01 08:00:00         3.0445    
+    2025-01-01 09:00:00          3.385    
+    2025-01-01 10:00:00         3.7255    
+    2025-01-01 11:00:00          4.066    
+    2025-01-01 12:00:00         4.4065    
+    2025-01-01 13:00:00          4.747    
+    2025-01-01 14:00:00         5.0875    
+    2025-01-01 15:00:00          5.428    
+    2025-01-01 16:00:00         5.7685    
+    2025-01-01 17:00:00          6.109    
+    2025-01-01 18:00:00         6.4495    
+    2025-01-01 19:00:00           6.79    
+    2025-01-01 20:00:00         7.1305    
+    2025-01-01 21:00:00          7.471    
+    2025-01-01 22:00:00         7.8115    
+    2025-01-01 23:00:00          8.152    
+
+\nForecast completed successfully!
+=== Starting electricity_forecast.m ===
+Reading file as text: data.xlsx
+Header: Date,Load,Price
+Successfully loaded data file: data.xlsx
+Number of rows: 7
+Number of columns: 3
+Column names: Date, Load, Price
+First 5 rows:
+       Date       Load    Price
+    __________    ____    _____
+
+    2024-12-25    1000     50  
+    2024-12-26    1050     52  
+    2024-12-27     980     49  
+    2024-12-28    1100     55  
+    2024-12-29    1150     58  
+
+Data loaded successfully
+Checking column availability:
+Available columns: Date, Load, Price
+Date column type: datetime
+Price column type: double
+Load column type: double
+Successfully extracted time series data
+Number of data points: 7
+Date range: 25-Dec-2024 to 31-Dec-2024
+Price range: 48 to 58
+Error in stationarity test:
+Effective sample size of the data less than the minimum 10 in the table of critical values.
+[警告: Lower bound constraints are active; standard errors may be inaccurate.] 
+[> 位置：<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('arima/estimate', 'E:\123pan\toolbox\econ\econ\@arima\estimate.m', 1242)" style="font-weight:bold">arima/estimate</a> (<a href="matlab: opentoline('E:\123pan\toolbox\econ\econ\@arima\estimate.m',1242,0)">第 1242 行</a>)
+位置: <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('electricity_forecast', 'C:\Users\Administrator\Desktop\bishe\electricity_forecast.m', 140)" style="font-weight:bold">electricity_forecast</a> (<a href="matlab: opentoline('C:\Users\Administrator\Desktop\bishe\electricity_forecast.m',140,0)">第 140 行</a>)] 
+ 
+    ARIMA(1,1,1) Model (Gaussian Distribution):
+ 
+                 Value      StandardError    TStatistic    PValue 
+                ________    _____________    __________    _______
+
+    Constant     0.32164        0.4981         0.64574     0.51845
+    AR{1}       0.055393       0.89546        0.061859     0.95067
+    MA{1}             -1       0.74194         -1.3478     0.17771
+    Variance      11.054        15.905         0.69503     0.48703
+
+Successfully fitted ARIMA model
+  <a href="matlab:helpPopup('arima')" style="font-weight:bold">arima</a> - 属性:
+
+     Description: "ARIMA(1,1,1) Model (Gaussian Distribution)"
+      SeriesName: "Y"
+    Distribution: Name = "Gaussian"
+               P: 2
+               D: 1
+               Q: 1
+        Constant: 0.321639
+              AR: {0.0553927} at lag [1]
+             SAR: {}
+              MA: {-1} at lag [1]
+             SMA: {}
+     Seasonality: 0
+            Beta: [1×0]
+        Variance: 11.0542
+forecast_values shape: 24   1
+forecast_ci shape: 24   1
+Forecast completed successfully
+Plot 1 completed
+Plot 2 completed
+Forecast results saved to forecast_results.xlsx
+\nForecast results:
+           Time            ForecastedPrice
+    ___________________    _______________
+
+    2025-01-01 00:00:00        0.32164    
+    2025-01-01 01:00:00         0.6611    
+    2025-01-01 02:00:00         1.0015    
+    2025-01-01 03:00:00          1.342    
+    2025-01-01 04:00:00         1.6825    
+    2025-01-01 05:00:00          2.023    
+    2025-01-01 06:00:00         2.3635    
+    2025-01-01 07:00:00          2.704    
+    2025-01-01 08:00:00         3.0445    
+    2025-01-01 09:00:00          3.385    
+    2025-01-01 10:00:00         3.7255    
+    2025-01-01 11:00:00          4.066    
+    2025-01-01 12:00:00         4.4065    
+    2025-01-01 13:00:00          4.747    
+    2025-01-01 14:00:00         5.0875    
+    2025-01-01 15:00:00          5.428    
+    2025-01-01 16:00:00         5.7685    
+    2025-01-01 17:00:00          6.109    
+    2025-01-01 18:00:00         6.4495    
+    2025-01-01 19:00:00           6.79    
+    2025-01-01 20:00:00         7.1305    
+    2025-01-01 21:00:00          7.471    
+    2025-01-01 22:00:00         7.8115    
+    2025-01-01 23:00:00          8.152    
+
+\nForecast completed successfully!
